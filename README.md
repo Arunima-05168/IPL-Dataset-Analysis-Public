@@ -110,8 +110,7 @@ ipl-analysis-dashboard/
 
 ## 👤 Author
 
-* **Sourish Dey**
-
+* **Arunima Dutta
 
 ---
 
